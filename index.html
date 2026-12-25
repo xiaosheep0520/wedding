@@ -1,1 +1,1609 @@
-file:///C:/Users/20240723/Downloads/Wentao%20&%20Wenling%20%E5%A9%9A%E7%A6%AE%E9%82%80%E8%AB%8B%E5%87%BD%20(3).html
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wentao &amp; Wenling｜Wedding Invitation 2027.04.25</title>
+    <meta name="description" content="Wentao &amp; Wenling 婚禮邀請函 — 往後餘生，請多指教。2027年4月25日於宜蘭蘭城晶英酒店 6F 宴會一廳。">
+
+    <!-- Google Fonts: Cormorant Garamond & Noto Serif TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Noto+Serif+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        /* 自訂 Morandi 暖陽色系與字體配置 */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: {
+                            DEFAULT: '#d4a373',
+                            dark: '#b88655',
+                            light: '#ead6c0',
+                        },
+                        sage: {
+                            DEFAULT: '#8da399',
+                            dark: '#6d8379',
+                            light: '#dde5e1',
+                        },
+                        ivory: {
+                            DEFAULT: '#faf8f5',
+                            surface: '#f4efe8',
+                            footer: '#f3ede4',
+                            line: '#e6ddd1',
+                        },
+                        charcoal: {
+                            DEFAULT: '#3a342e',
+                            muted: '#7a7066',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Cormorant Garamond"', '"Noto Serif TC"', 'serif'],
+                        tc: ['"Noto Serif TC"', '"Cormorant Garamond"', 'serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* =========================================================
+           全域設計系統變數與封面焦點微調參數
+           （若想手動微調 cover 模式下人物上下位置，數值越大畫面越往上移）
+           ========================================================= */
+        :root {
+            --color-sand: #d4a373;
+            --color-sand-dark: #b88655;
+            --color-sage: #8da399;
+            --color-sage-dark: #6d8379;
+            --color-ivory: #faf8f5;
+            --color-surface: #f4efe8;
+            --color-charcoal: #3a342e;
+            --color-muted: #7a7066;
+
+            --hero-pos-x: 50%;
+            --hero-pos-y-mobile: 28%;
+            --hero-pos-y-desktop: 35%;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--color-ivory);
+            color: var(--color-charcoal);
+            font-family: "Noto Serif TC", "Cormorant Garamond", serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* 關鍵防斷行保護：確保站名、出口、路名、地址、客運與電話在手機版絕不截斷 */
+        .no-wrap {
+            white-space: nowrap;
+        }
+
+        .font-display {
+            font-family: "Cormorant Garamond", "Noto Serif TC", serif;
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* 固定毛玻璃導覽列與捲動陰影強化 */
+        .site-nav {
+            background-color: rgba(250, 248, 245, 0.78);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 163, 115, 0.20);
+            transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .site-nav.is-scrolled {
+            background-color: rgba(250, 248, 245, 0.92);
+            border-bottom-color: rgba(212, 163, 115, 0.32);
+            box-shadow: 0 10px 30px -16px rgba(58, 52, 46, 0.14);
+        }
+
+        /* 雙層自適應封面區塊（圖片載入失敗時的 Morandi 暖陽漸層備援） */
+        .hero-section {
+            background: linear-gradient(155deg, #d4a373 0%, #c09166 48%, #8da399 100%);
+        }
+
+        /* 滿版裁切模式下的焦點位置（數值越高，照片越向上提起避免遮臉） */
+        .hero-cover-position {
+            object-position: var(--hero-pos-x) var(--hero-pos-y-mobile);
+        }
+        @media (min-width: 768px) {
+            .hero-cover-position {
+                object-position: var(--hero-pos-x) var(--hero-pos-y-desktop);
+            }
+        }
+
+        /* 僅壓暗最下緣 30% 的漸層遮罩，讓上方 70% 以上保持明亮清晰 */
+        .hero-bottom-gradient {
+            background: linear-gradient(
+                to top,
+                rgba(32, 26, 21, 0.72) 0%,
+                rgba(32, 26, 21, 0.38) 14%,
+                rgba(32, 26, 21, 0) 30%
+            );
+        }
+
+        /* 藝術感白色微光倒數卡片（Soft Shadow + 圓角 + 內高光） */
+        .luminous-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(255, 253, 250, 0.86));
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow:
+                0 14px 36px rgba(141, 163, 153, 0.14),
+                0 4px 12px rgba(212, 163, 115, 0.10),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+        .luminous-card:hover {
+            transform: translateY(-3px);
+            box-shadow:
+                0 18px 42px rgba(141, 163, 153, 0.2),
+                0 6px 16px rgba(212, 163, 115, 0.14),
+                inset 0 1px 0 rgba(255, 255, 255, 0.95);
+        }
+
+        /* 垂直 V-Card 資訊卡片 */
+        .v-card {
+            background: rgba(255, 255, 255, 0.94);
+            border: 1px solid rgba(212, 163, 115, 0.22);
+            box-shadow:
+                0 18px 44px -22px rgba(58, 52, 46, 0.12),
+                0 4px 14px -6px rgba(212, 163, 115, 0.10);
+        }
+
+        /* 摺疊式面板 (Accordion) 平滑開合 */
+        .accordion-panel {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: max-height 0.42s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.32s ease;
+        }
+        .accordion-item.is-open .accordion-panel {
+            opacity: 1;
+        }
+        .accordion-chevron {
+            transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .accordion-item.is-open .accordion-chevron {
+            transform: rotate(180deg);
+        }
+
+        /* 智能條件欄位平順顯示/隱藏 */
+        .conditional-fields {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            pointer-events: none;
+            transition: max-height 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease, margin-top 0.35s ease;
+            margin-top: 0;
+        }
+        .conditional-fields.is-visible {
+            opacity: 1;
+            pointer-events: auto;
+            margin-top: 1.5rem;
+        }
+
+        /* 表單欄位樣式 */
+        .rsvp-input {
+            background-color: #faf8f5;
+            border: 1px solid rgba(212, 163, 115, 0.34);
+            color: var(--color-charcoal);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+        }
+        .rsvp-input::placeholder {
+            color: rgba(122, 112, 102, 0.65);
+        }
+        .rsvp-input:focus {
+            outline: none;
+            background-color: #ffffff;
+            border-color: var(--color-sand);
+            box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.18);
+        }
+        .rsvp-input.has-error {
+            border-color: #b56557;
+            box-shadow: 0 0 0 3px rgba(181, 101, 87, 0.10);
+        }
+        .rsvp-input:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+            background-color: #f4efe8;
+        }
+
+        select.rsvp-input {
+            appearance: none;
+            -webkit-appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238da399' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 16px;
+            padding-right: 2.75rem;
+        }
+
+        /* 暖陽漸層主要按鈕 */
+        .btn-sand {
+            background: linear-gradient(135deg, #d4a373 0%, #b88655 100%);
+            box-shadow: 0 12px 28px -12px rgba(184, 134, 85, 0.55);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+        }
+        .btn-sand:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 34px -12px rgba(184, 134, 85, 0.65);
+            filter: brightness(1.03);
+        }
+        .btn-sand:active:not(:disabled) {
+            transform: translateY(0);
+        }
+
+        /* 捲動進場淡入動畫 */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1), transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.is-revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 減少動態偏好保護 */
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            .luminous-card,
+            .accordion-panel,
+            .accordion-chevron,
+            .conditional-fields {
+                transition: none;
+            }
+        }
+
+        ::selection {
+            background-color: rgba(212, 163, 115, 0.26);
+            color: var(--color-charcoal);
+        }
+    </style>
+</head>
+<body class="bg-ivory text-charcoal overflow-x-hidden">
+
+    <!-- =========================================================
+         1. 固定毛玻璃導覽列 (Fixed Frosted-Glass Navbar)
+         ========================================================= -->
+    <header id="siteNav" class="site-nav fixed top-0 left-0 w-full z-50 h-14 md:h-16">
+        <div class="max-w-6xl mx-auto h-full px-3 sm:px-8 flex items-center justify-between gap-2">
+            <!-- 左側品牌：圓形徽標 W & W + Wentao & Wenling -->
+            <a href="#top" class="flex items-center gap-2 shrink-0 group" aria-label="回到頂端">
+                <span class="w-8 h-8 rounded-full border border-sand/65 bg-white/80 flex items-center justify-center font-display text-[11px] tracking-[0.06em] text-charcoal whitespace-nowrap transition-colors group-hover:border-sand group-hover:bg-white">
+                    W&nbsp;&amp;&nbsp;W
+                </span>
+                <span class="hidden sm:inline font-display text-base tracking-[0.14em] text-charcoal whitespace-nowrap">
+                    Wentao &amp; Wenling
+                </span>
+            </a>
+
+            <!-- 右側單行導覽連結 -->
+            <nav class="flex items-center gap-3 sm:gap-7 shrink-0" aria-label="主導覽選單">
+                <a href="#about" class="whitespace-nowrap text-[12px] sm:text-sm tracking-[0.1em] sm:tracking-[0.14em] text-charcoal/85 hover:text-sand-dark transition-colors py-1.5">
+                    關於我們
+                </a>
+                <a href="#details" class="whitespace-nowrap text-[12px] sm:text-sm tracking-[0.1em] sm:tracking-[0.14em] text-charcoal/85 hover:text-sand-dark transition-colors py-1.5">
+                    婚禮詳情
+                </a>
+                <a href="#rsvp" class="whitespace-nowrap text-[12px] sm:text-sm tracking-[0.1em] sm:tracking-[0.14em] px-3 sm:px-4 py-1.5 rounded-full border border-sand/65 bg-white/75 text-charcoal hover:bg-sand hover:text-white hover:border-sand transition-all duration-300">
+                    出席回函
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- =========================================================
+             2. 雙層自適應全螢幕封面 (Adaptive Face-Safe Hero Cover)
+             ========================================================= -->
+        <section id="hero" class="hero-section h-[100svh] min-h-[600px] max-h-[1100px] w-full relative overflow-hidden">
+            <!-- 背景柔焦環境層（於比例差異大時顯示，避免黑邊與人物裁切） -->
+            <img
+                id="heroBlurBg"
+                src="https://i.postimg.cc/Dwsn1g70/S-69001294.jpg"
+                alt=""
+                aria-hidden="true"
+                referrerpolicy="no-referrer"
+                class="hidden absolute inset-0 w-full h-full object-cover blur-2xl scale-110 brightness-[0.88] saturate-[0.9] pointer-events-none"
+                onerror="this.style.display='none';"
+            >
+            <!-- 暖調莫蘭迪環境輕紗 -->
+            <div id="heroBlurTint" class="hidden absolute inset-0 pointer-events-none" style="background: rgba(248, 244, 238, 0.14);"></div>
+
+            <!-- 前景清晰主圖容器（由 updateHeroFraming() 動態切換裁切/完整模式） -->
+            <div id="heroMainWrap" class="absolute inset-0">
+                <img
+                    id="heroMainImg"
+                    src="https://i.postimg.cc/Dwsn1g70/S-69001294.jpg"
+                    alt="Wentao &amp; Wenling 婚紗封面照"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover hero-cover-position"
+                    onerror="this.style.opacity='0';"
+                >
+            </div>
+
+            <!-- 低高度底部漸層遮罩（上方 70% 以上保持明亮清晰） -->
+            <div class="hero-bottom-gradient absolute inset-0 pointer-events-none"></div>
+
+            <!-- 底部緊湊排版文字區 -->
+            <div class="relative z-10 h-full flex flex-col items-center justify-end pb-6 md:pb-8 px-4 text-center text-white pointer-events-none">
+                <p class="font-display text-[11px] sm:text-xs tracking-[0.34em] uppercase text-sand-light drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]">
+                    WEDDING INVITATION
+                </p>
+                <h1 class="mt-1 font-display font-light text-[clamp(1.75rem,6.4vw,3.35rem)] leading-[1.08] tracking-[0.07em] whitespace-nowrap drop-shadow-[0_3px_16px_rgba(0,0,0,0.42)]">
+                    Wentao &amp; Wenling
+                </h1>
+                <p class="mt-1.5 text-sm sm:text-base font-light tracking-[0.26em] text-white/95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.4)]">
+                    往後餘生，請多指教
+                </p>
+                <p class="mt-1.5 font-display text-xs sm:text-[13px] tracking-[0.2em] text-white/90 drop-shadow-[0_2px_8px_rgba(0,0,0,0.42)]">
+                    <span class="no-wrap">2027.04.25</span>
+                    <span class="mx-1.5 opacity-75">&middot;</span>
+                    <span class="no-wrap">SUNDAY</span>
+                    <span class="mx-1.5 opacity-75">&middot;</span>
+                    <span class="no-wrap font-tc tracking-[0.14em]">宜蘭蘭城晶英酒店</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             3. 藝術感倒數計時器 (White Luminous Glow Cards)
+             ========================================================= -->
+        <section id="countdown" class="relative py-20 sm:py-24 px-4 sm:px-8 bg-ivory border-b border-ivory-line/80 overflow-hidden">
+            <!-- 背景柔光暈 -->
+            <div class="absolute -top-10 left-1/4 w-64 h-64 rounded-full bg-sand/[0.12] blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-12 right-1/4 w-72 h-72 rounded-full bg-sage/[0.14] blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 max-w-4xl mx-auto text-center reveal">
+                <p class="font-display text-xs sm:text-sm tracking-[0.34em] uppercase text-sage-dark">
+                    COUNTDOWN TO OUR DAY
+                </p>
+                <h2 class="mt-2 text-2xl sm:text-3xl font-normal tracking-[0.22em] text-charcoal">
+                    倒數迎接我們的日子
+                </h2>
+                <p class="mt-3 text-xs sm:text-sm tracking-[0.14em] text-charcoal-muted">
+                    <span class="no-wrap">2027年4月25日（日）</span>
+                    <span class="no-wrap ml-1">18:00 晚宴開席</span>
+                </p>
+
+                <!-- 4 張獨立白色微光卡片 -->
+                <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 max-w-3xl mx-auto">
+                    <!-- DAYS / 天 -->
+                    <div class="luminous-card rounded-2xl px-3.5 sm:px-5 py-5 sm:py-6 flex items-center justify-center gap-3 sm:gap-3.5">
+                        <span id="cd-days" class="font-display tabular-nums text-[2rem] sm:text-5xl font-light text-charcoal leading-none min-w-[2ch] text-right">
+                            00
+                        </span>
+                        <span class="w-px h-9 bg-gradient-to-b from-transparent via-[#d4a373]/55 to-transparent shrink-0" aria-hidden="true"></span>
+                        <div class="flex flex-col items-start text-left leading-tight">
+                            <span class="text-sm sm:text-base tracking-[0.1em] text-charcoal">天</span>
+                            <span class="mt-1 font-display text-[10px] sm:text-[11px] tracking-[0.2em] text-sand-dark uppercase">DAYS</span>
+                        </div>
+                    </div>
+
+                    <!-- HOURS / 時 -->
+                    <div class="luminous-card rounded-2xl px-3.5 sm:px-5 py-5 sm:py-6 flex items-center justify-center gap-3 sm:gap-3.5">
+                        <span id="cd-hours" class="font-display tabular-nums text-[2rem] sm:text-5xl font-light text-charcoal leading-none min-w-[2ch] text-right">
+                            00
+                        </span>
+                        <span class="w-px h-9 bg-gradient-to-b from-transparent via-[#d4a373]/55 to-transparent shrink-0" aria-hidden="true"></span>
+                        <div class="flex flex-col items-start text-left leading-tight">
+                            <span class="text-sm sm:text-base tracking-[0.1em] text-charcoal">時</span>
+                            <span class="mt-1 font-display text-[10px] sm:text-[11px] tracking-[0.2em] text-sand-dark uppercase">HOURS</span>
+                        </div>
+                    </div>
+
+                    <!-- MINUTES / 分 -->
+                    <div class="luminous-card rounded-2xl px-3.5 sm:px-5 py-5 sm:py-6 flex items-center justify-center gap-3 sm:gap-3.5">
+                        <span id="cd-mins" class="font-display tabular-nums text-[2rem] sm:text-5xl font-light text-charcoal leading-none min-w-[2ch] text-right">
+                            00
+                        </span>
+                        <span class="w-px h-9 bg-gradient-to-b from-transparent via-[#d4a373]/55 to-transparent shrink-0" aria-hidden="true"></span>
+                        <div class="flex flex-col items-start text-left leading-tight">
+                            <span class="text-sm sm:text-base tracking-[0.1em] text-charcoal">分</span>
+                            <span class="mt-1 font-display text-[10px] sm:text-[11px] tracking-[0.2em] text-sand-dark uppercase">MINUTES</span>
+                        </div>
+                    </div>
+
+                    <!-- SECONDS / 秒 -->
+                    <div class="luminous-card rounded-2xl px-3.5 sm:px-5 py-5 sm:py-6 flex items-center justify-center gap-3 sm:gap-3.5">
+                        <span id="cd-secs" class="font-display tabular-nums text-[2rem] sm:text-5xl font-light text-sage-dark leading-none min-w-[2ch] text-right">
+                            00
+                        </span>
+                        <span class="w-px h-9 bg-gradient-to-b from-transparent via-[#d4a373]/55 to-transparent shrink-0" aria-hidden="true"></span>
+                        <div class="flex flex-col items-start text-left leading-tight">
+                            <span class="text-sm sm:text-base tracking-[0.1em] text-charcoal">秒</span>
+                            <span class="mt-1 font-display text-[10px] sm:text-[11px] tracking-[0.2em] text-sage-dark uppercase">SECONDS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             4. 關於我們 (#about) — 嚴格保留指定原文與單行排版
+             ========================================================= -->
+        <section id="about" class="scroll-mt-20 py-20 sm:py-28 px-4 sm:px-6 bg-ivory-surface/75">
+            <div class="max-w-3xl mx-auto text-center reveal">
+                <!-- 優雅植物細線裝飾 -->
+                <svg class="w-11 h-11 mx-auto text-sage mb-4" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <path d="M32 54V16" stroke-linecap="round"/>
+                    <path d="M32 28C24 26 19 20 18 12C25 13 30 18 32 28Z" fill="rgba(141,163,153,0.16)"/>
+                    <path d="M32 34C40 32 45 26 46 18C39 19 34 24 32 34Z" fill="rgba(212,163,115,0.18)"/>
+                    <circle cx="32" cy="12" r="2.5" stroke="#d4a373"/>
+                </svg>
+
+                <p class="font-display text-xs sm:text-sm tracking-[0.36em] uppercase text-sand-dark">
+                    OUR STORY
+                </p>
+                <h2 class="mt-2 text-2xl sm:text-3xl font-normal tracking-[0.24em] text-charcoal">
+                    關於我們
+                </h2>
+
+                <div class="mt-9 rounded-3xl bg-white/[0.92] border border-ivory-line px-5 sm:px-6 md:px-12 py-10 sm:py-14 shadow-[0_18px_48px_-24px_rgba(58,52,46,0.12)] relative">
+                    <span class="absolute top-4 left-4 w-6 h-6 border-t border-l border-sand/45 rounded-tl-md pointer-events-none"></span>
+                    <span class="absolute bottom-4 right-4 w-6 h-6 border-b border-r border-sage/45 rounded-br-md pointer-events-none"></span>
+
+                    <div class="space-y-4 text-[14.5px] md:text-[15.5px] lg:text-base leading-[2.1] tracking-[0.03em] md:tracking-[0.06em] text-charcoal-muted font-light">
+                        <p class="[text-wrap:balance] sm:whitespace-nowrap">在歲月的溫柔流轉裡，我們遇見了彼此最安心的歸屬。</p>
+                        <p class="[text-wrap:balance] sm:whitespace-nowrap">從相識、相知到攜手走向下一個篇章。</p>
+                        <p class="[text-wrap:balance] sm:whitespace-nowrap">誠摯邀請您與我們一同迎接人生中最溫暖的新篇章，舉杯共享這份喜悅。</p>
+                    </div>
+
+                    <div class="flex items-center justify-center gap-3 my-7">
+                        <span class="w-8 h-px bg-sand/45"></span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-sage/80"></span>
+                        <span class="w-8 h-px bg-sand/45"></span>
+                    </div>
+
+                    <p class="font-display italic text-2xl sm:text-[1.75rem] tracking-[0.08em] text-charcoal/90 whitespace-nowrap">
+                        — Wentao &amp; Wenling
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             5. 婚禮詳情 (#details) — 垂直 V-Cards（不含穿搭色系建議）
+             ========================================================= -->
+        <section id="details" class="scroll-mt-20 py-20 sm:py-28 px-4 sm:px-8 bg-ivory border-y border-ivory-line/80">
+            <div class="max-w-xl mx-auto">
+                <div class="text-center mb-12 reveal">
+                    <p class="font-display text-xs sm:text-sm tracking-[0.36em] uppercase text-sage-dark">
+                        WEDDING DETAILS
+                    </p>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-normal tracking-[0.24em] text-charcoal">
+                        婚禮詳情
+                    </h2>
+                    <div class="flex items-center justify-center gap-3 mt-5">
+                        <span class="w-10 h-px bg-sand/45"></span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+                        <span class="w-10 h-px bg-sand/45"></span>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Card 01: 婚宴日期與時間 -->
+                    <article class="v-card rounded-3xl p-7 sm:p-10 text-center reveal">
+                        <p class="font-display text-xs tracking-[0.32em] text-sand-dark uppercase">01 &middot; DATE &amp; TIME</p>
+                        <h3 class="mt-2 text-xl tracking-[0.2em] text-charcoal">婚宴日期與時間</h3>
+                        <div class="w-8 h-px bg-sage/55 mx-auto my-5"></div>
+
+                        <p class="text-base sm:text-lg tracking-[0.14em] text-charcoal">
+                            <span class="no-wrap">2027年4月25日</span><span class="no-wrap">（星期日）</span>
+                        </p>
+
+                        <!-- 雙欄平衡時間配置 -->
+                        <div class="mt-7 max-w-sm mx-auto grid grid-cols-2 gap-6 items-start pt-6 border-t border-ivory-line relative">
+                            <span class="absolute left-1/2 top-6 bottom-0 w-px bg-ivory-line -translate-x-1/2" aria-hidden="true"></span>
+                            <div>
+                                <p class="font-display text-4xl font-light text-charcoal leading-none tabular-nums">17:00</p>
+                                <p class="mt-2 text-sm tracking-[0.14em] text-charcoal no-wrap">迎賓雞尾酒</p>
+                                <div class="mt-1.5 text-xs tracking-[0.12em] text-charcoal-muted leading-relaxed">
+                                    <span class="no-wrap block">360度環拍機</span>
+                                    <span class="no-wrap block">摺氣球</span>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="font-display text-4xl font-light text-sand-dark leading-none tabular-nums">18:00</p>
+                                <p class="mt-2 text-sm tracking-[0.14em] text-charcoal no-wrap">晚宴開席</p>
+                            </div>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="addCalendarBtn"
+                            class="mt-8 inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-sage/65 text-xs sm:text-sm tracking-[0.14em] text-sage-dark hover:bg-sage hover:text-white transition-all duration-300 no-wrap"
+                        >
+                            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <rect x="3" y="4" width="18" height="18" rx="3"/>
+                                <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" stroke-linecap="round"/>
+                            </svg>
+                            <span>加入行事曆 (.ics)</span>
+                        </button>
+                    </article>
+
+                    <!-- Card 02: 宴客地點 -->
+                    <article class="v-card rounded-3xl p-7 sm:p-10 text-center reveal">
+                        <p class="font-display text-xs tracking-[0.32em] text-sand-dark uppercase">02 &middot; VENUE</p>
+                        <h3 class="mt-2 text-xl tracking-[0.2em] text-charcoal">宴客地點</h3>
+                        <div class="w-8 h-px bg-sage/55 mx-auto my-5"></div>
+
+                        <div class="w-11 h-11 rounded-full bg-sage-light/65 border border-sage/35 flex items-center justify-center mx-auto mb-4 text-sage-dark">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 21s-7-5.6-7-11.2A7 7 0 0 1 19 9.8C19 15.4 12 21 12 21z"/>
+                                <circle cx="12" cy="9.5" r="2.5"/>
+                            </svg>
+                        </div>
+
+                        <p class="text-lg sm:text-xl font-medium tracking-[0.12em] text-charcoal leading-relaxed">
+                            <span class="no-wrap">宜蘭蘭城晶英酒店</span>
+                            <span class="no-wrap text-sand-dark ml-1">6F 宴會一廳</span>
+                        </p>
+                        <p class="mt-2 text-sm sm:text-[15px] tracking-[0.08em] text-charcoal-muted leading-relaxed">
+                            <span class="no-wrap">260 宜蘭縣宜蘭市</span><span class="no-wrap">民權路二段 36 號</span>
+                        </p>
+                        <p class="mt-1.5 text-xs sm:text-sm tracking-[0.1em] text-charcoal-muted">
+                            飯店專線：<a href="tel:039351000" class="no-wrap text-charcoal hover:text-sand-dark underline decoration-sand/45 underline-offset-4">03-935-1000</a>
+                        </p>
+
+                        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+                            <button
+                                type="button"
+                                id="copyAddressBtn"
+                                data-address="260 宜蘭縣宜蘭市民權路二段36號"
+                                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ivory-surface border border-sand/40 text-xs sm:text-sm tracking-[0.14em] text-charcoal hover:border-sand hover:bg-white transition-all duration-300 no-wrap"
+                            >
+                                <svg class="w-4 h-4 text-sand-dark shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <rect x="9" y="9" width="11" height="11" rx="2"/>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                                </svg>
+                                <span>複製地址</span>
+                            </button>
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E8%98%AD%E8%98%AD%E5%9F%8E%E6%99%B6%E8%8B%B1%E9%85%92%E5%BA%97"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-sage/65 text-xs sm:text-sm tracking-[0.14em] text-sage-dark hover:bg-sage hover:text-white transition-all duration-300 no-wrap"
+                            >
+                                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <path d="M14 4h6v6M20 4L10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>開啟 Google 地圖</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 03: 婚禮流程 -->
+                    <article class="v-card rounded-3xl p-7 sm:p-10 reveal">
+                        <div class="text-center">
+                            <p class="font-display text-xs tracking-[0.32em] text-sand-dark uppercase">03 &middot; TIMELINE</p>
+                            <h3 class="mt-2 text-xl tracking-[0.2em] text-charcoal">婚禮流程</h3>
+                            <div class="w-8 h-px bg-sage/55 mx-auto my-5"></div>
+                        </div>
+
+                        <ol class="mt-6 max-w-md mx-auto space-y-6 relative before:content-[''] before:absolute before:left-[68px] before:top-2.5 before:bottom-2.5 before:w-px before:bg-gradient-to-b before:from-sand/60 before:via-sage/50 before:to-sand/55">
+                            <!-- 17:00（圓點頂端對齊） -->
+                            <li class="flex items-start gap-5 relative">
+                                <span class="font-display text-lg leading-6 text-sand-dark w-12 text-right tabular-nums shrink-0">17:00</span>
+                                <span class="w-2.5 h-2.5 mt-[7px] rounded-full bg-white border-2 border-sand shrink-0 z-10"></span>
+                                <div class="min-w-0">
+                                    <p class="text-[15px] leading-6 tracking-[0.08em] text-charcoal">
+                                        <span class="no-wrap">迎賓雞尾酒、</span><span class="no-wrap">360度環拍機、</span><span class="no-wrap">摺氣球</span>
+                                    </p>
+                                    <p class="font-display text-xs sm:text-[13px] tracking-[0.06em] text-charcoal-muted mt-0.5">
+                                        Welcome Cocktail, 360&deg; Photo Booth &amp; Balloon Art
+                                    </p>
+                                </div>
+                            </li>
+                            <!-- 18:00 -->
+                            <li class="flex items-center gap-5 relative">
+                                <span class="font-display text-lg text-sand-dark w-12 text-right tabular-nums shrink-0">18:00</span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-sand shrink-0 z-10"></span>
+                                <div class="min-w-0">
+                                    <p class="text-[15px] tracking-[0.08em] text-charcoal no-wrap">新人進場與晚宴開席</p>
+                                    <p class="font-display text-xs sm:text-[13px] tracking-[0.06em] text-charcoal-muted">Grand Entrance &amp; Banquet Begins</p>
+                                </div>
+                            </li>
+                            <!-- 18:30 -->
+                            <li class="flex items-center gap-5 relative">
+                                <span class="font-display text-lg text-sand-dark w-12 text-right tabular-nums shrink-0">18:30</span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-white border-2 border-sage shrink-0 z-10"></span>
+                                <div class="min-w-0">
+                                    <p class="text-[15px] tracking-[0.08em] text-charcoal no-wrap">晚宴美饌與祝福</p>
+                                    <p class="font-display text-xs sm:text-[13px] tracking-[0.06em] text-charcoal-muted">Dinner &amp; Toasts</p>
+                                </div>
+                            </li>
+                            <!-- 20:30 -->
+                            <li class="flex items-center gap-5 relative">
+                                <span class="font-display text-lg text-sand-dark w-12 text-right tabular-nums shrink-0">20:30</span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-sage shrink-0 z-10"></span>
+                                <div class="min-w-0">
+                                    <p class="text-[15px] tracking-[0.08em] text-charcoal no-wrap">送客留影紀念</p>
+                                    <p class="font-display text-xs sm:text-[13px] tracking-[0.06em] text-charcoal-muted">Farewell &amp; Memories</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </article>
+
+                    <!-- Card 04: 交通指引（預設全部收合之摺疊面板 Accordion） -->
+                    <article class="v-card rounded-3xl p-6 sm:p-9 reveal">
+                        <div class="text-center mb-6">
+                            <p class="font-display text-xs tracking-[0.32em] text-sand-dark uppercase">04 &middot; TRANSPORTATION</p>
+                            <h3 class="mt-2 text-xl tracking-[0.2em] text-charcoal">交通指引</h3>
+                            <p class="mt-2 text-xs tracking-[0.12em] text-charcoal-muted">點擊下方項目展開詳細交通路線</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <!-- Panel 1: 台鐵／國道客運 -->
+                            <div class="accordion-item rounded-2xl border border-ivory-line bg-ivory/70 overflow-hidden">
+                                <button
+                                    type="button"
+                                    class="accordion-trigger w-full px-4 sm:px-6 py-4 flex items-center justify-between gap-3 text-left hover:bg-ivory-surface/70 transition-colors"
+                                    aria-expanded="false"
+                                    aria-controls="panel-transit"
+                                >
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <span class="w-8 h-8 rounded-full bg-sage-light/85 text-sage-dark flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                                <rect x="5" y="3" width="14" height="14" rx="3"/>
+                                                <path d="M5 11h14M9 21l2-4m4 4l-2-4" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <div class="min-w-0">
+                                            <p class="text-sm sm:text-[15px] tracking-[0.1em] text-charcoal no-wrap">台鐵／國道客運</p>
+                                            <p class="font-display text-[11px] tracking-[0.12em] text-charcoal-muted">By Train &amp; Highway Bus</p>
+                                        </div>
+                                    </div>
+                                    <svg class="accordion-chevron w-5 h-5 text-sand-dark shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div id="panel-transit" class="accordion-panel">
+                                    <div class="px-4 sm:px-6 pb-5 pt-3 border-t border-ivory-line/80 text-sm leading-[2] tracking-[0.04em] text-charcoal-muted space-y-3 bg-white/80">
+                                        <p>
+                                            搭乘台鐵至<span class="no-wrap font-medium text-charcoal">宜蘭火車站</span>，步行沿<span class="no-wrap font-medium text-charcoal">光復路</span>、<span class="no-wrap font-medium text-charcoal">舊城南路</span>約 10 分鐘抵達飯店。
+                                        </p>
+                                        <p>
+                                            搭乘<span class="no-wrap font-medium text-charcoal">葛瑪蘭客運</span>、<span class="no-wrap font-medium text-charcoal">首都客運</span>、<span class="no-wrap font-medium text-charcoal">國光客運</span>至<span class="no-wrap font-medium text-charcoal">宜蘭轉運站</span>，轉乘計程車前往飯店。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Panel 2: 自行開車與停車資訊 -->
+                            <div class="accordion-item rounded-2xl border border-ivory-line bg-ivory/70 overflow-hidden">
+                                <button
+                                    type="button"
+                                    class="accordion-trigger w-full px-4 sm:px-6 py-4 flex items-center justify-between gap-3 text-left hover:bg-ivory-surface/70 transition-colors"
+                                    aria-expanded="false"
+                                    aria-controls="panel-driving"
+                                >
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <span class="w-8 h-8 rounded-full bg-sand-light/70 text-sand-dark flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                                <path d="M5 13l1.5-5A2 2 0 0 1 8.4 6.5h7.2a2 2 0 0 1 1.9 1.5L19 13v5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H8v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-5z"/>
+                                                <path d="M5 13h14" stroke-linecap="round"/>
+                                            </svg>
+                                        </span>
+                                        <div class="min-w-0">
+                                            <p class="text-sm sm:text-[15px] tracking-[0.1em] text-charcoal no-wrap">自行開車與停車資訊</p>
+                                            <p class="font-display text-[11px] tracking-[0.12em] text-charcoal-muted">By Car &amp; Parking</p>
+                                        </div>
+                                    </div>
+                                    <svg class="accordion-chevron w-5 h-5 text-sand-dark shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div id="panel-driving" class="accordion-panel">
+                                    <div class="px-4 sm:px-6 pb-5 pt-3 border-t border-ivory-line/80 text-sm leading-[2] tracking-[0.04em] text-charcoal-muted space-y-3 bg-white/80">
+                                        <p>
+                                            <strong class="text-charcoal font-medium">台北往宜蘭：</strong><span class="no-wrap font-medium text-charcoal">國道五號</span>南下 &rarr; 下<span class="no-wrap font-medium text-charcoal">宜蘭交流道</span> &rarr; 第一個紅綠燈右轉<span class="no-wrap font-medium text-charcoal">大福路</span> &rarr; 直行到底左轉接<span class="no-wrap font-medium text-charcoal">中山路五段</span> &rarr; 直行至<span class="no-wrap font-medium text-charcoal">民權路二段</span>右轉抵達。
+                                        </p>
+                                        <p>
+                                            <strong class="text-charcoal font-medium">台北經礁溪往宜蘭：</strong><span class="no-wrap font-medium text-charcoal">國道五號</span>南下 &rarr; 下<span class="no-wrap font-medium text-charcoal">頭城交流道</span>往<span class="no-wrap font-medium text-charcoal">礁溪</span>方向 &rarr; 接<span class="no-wrap font-medium text-charcoal">礁溪路七段</span>往<span class="no-wrap font-medium text-charcoal">宜蘭</span>方向 &rarr; 至<span class="no-wrap font-medium text-charcoal">民權路二段</span>右轉抵達。
+                                        </p>
+                                        <p>
+                                            <strong class="text-charcoal font-medium">花蓮往宜蘭：</strong><span class="no-wrap font-medium text-charcoal">國道五號</span>北上 &rarr; 下<span class="no-wrap font-medium text-charcoal">宜蘭交流道</span>過第一個紅綠燈迴轉直行 &rarr; 右轉接<span class="no-wrap font-medium text-charcoal">縣民大道二段</span> &rarr; 至<span class="no-wrap font-medium text-charcoal">中山路二段</span>右轉 &rarr; 直行接<span class="no-wrap font-medium text-charcoal">民權路二段</span>左轉抵達。
+                                        </p>
+                                        <p>
+                                            <strong class="text-charcoal font-medium">停車資訊：</strong>飯店<span class="no-wrap font-medium text-charcoal">地下三樓（B3）</span>、<span class="no-wrap font-medium text-charcoal">地下四樓（B4）</span>備有室內停車場供貴賓使用（搭乘電梯至<span class="no-wrap font-medium text-charcoal">6F 宴會一廳</span>）。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Panel 3: 機場交通與住宿接駁 -->
+                            <div class="accordion-item rounded-2xl border border-ivory-line bg-ivory/70 overflow-hidden">
+                                <button
+                                    type="button"
+                                    class="accordion-trigger w-full px-4 sm:px-6 py-4 flex items-center justify-between gap-3 text-left hover:bg-ivory-surface/70 transition-colors"
+                                    aria-expanded="false"
+                                    aria-controls="panel-airport"
+                                >
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <span class="w-8 h-8 rounded-full bg-sage-light/85 text-sage-dark flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                                <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.2-1.1.7l-1.2 2.4 6 3.5-3 3-2.5-.5-1.5 1.5 3.5 2 2 3.5 1.5-1.5-.5-2.5 3-3 3.5 6 2.4-1.2c.5-.2.8-.6.7-1.1z" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                        </span>
+                                        <div class="min-w-0">
+                                            <p class="text-sm sm:text-[15px] tracking-[0.1em] text-charcoal no-wrap">機場交通與住宿接駁</p>
+                                            <p class="font-display text-[11px] tracking-[0.12em] text-charcoal-muted">Airport &amp; Hotel Shuttle</p>
+                                        </div>
+                                    </div>
+                                    <svg class="accordion-chevron w-5 h-5 text-sand-dark shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                        <polyline points="6 9 12 15 18 9" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <div id="panel-airport" class="accordion-panel">
+                                    <div class="px-4 sm:px-6 pb-5 pt-3 border-t border-ivory-line/80 text-sm leading-[2] tracking-[0.04em] text-charcoal-muted space-y-3 bg-white/80">
+                                        <p>
+                                            <strong class="text-charcoal font-medium">桃園國際機場出發：</strong><span class="no-wrap font-medium text-charcoal">第一航廈</span>、<span class="no-wrap font-medium text-charcoal">第二航廈</span>可搭<span class="no-wrap font-medium text-charcoal">機場捷運</span>至<span class="no-wrap font-medium text-charcoal">台北車站</span>（轉台鐵至<span class="no-wrap font-medium text-charcoal">宜蘭火車站</span>或步行至<span class="no-wrap font-medium text-charcoal">台北轉運站</span>轉搭<span class="no-wrap font-medium text-charcoal">葛瑪蘭客運</span>至<span class="no-wrap font-medium text-charcoal">宜蘭轉運站</span>）；亦可搭乘<span class="no-wrap font-medium text-charcoal">統聯客運 1661</span>（<span class="no-wrap font-medium text-charcoal">宜蘭地區轉運站</span>－<span class="no-wrap font-medium text-charcoal">桃園國際機場</span>）直達<span class="no-wrap font-medium text-charcoal">宜蘭轉運站</span>（機場端不提供預先劃位）。
+                                        </p>
+                                        <div class="pt-2 border-t border-dashed border-ivory-line space-y-2">
+                                            <p>
+                                                <strong class="text-charcoal font-medium">住宿房客預約接駁：</strong><span class="no-wrap font-medium text-charcoal">蘭城晶英酒店</span> &harr; <span class="no-wrap font-medium text-charcoal">宜蘭火車站</span>（<span class="no-wrap font-medium text-charcoal">林森路出口</span> <span class="no-wrap font-medium text-charcoal">公車候車亭</span>）&harr; <span class="no-wrap font-medium text-charcoal">宜蘭轉運站</span>（<span class="no-wrap font-medium text-charcoal">第四月台</span>），單趟車程約 15–20 分鐘。
+                                            </p>
+                                            <ul class="space-y-1.5 pl-4 list-disc marker:text-sage text-[13px] sm:text-sm">
+                                                <li>
+                                                    飯店出發（僅下車）：<span class="no-wrap tabular-nums">10:30</span>、<span class="no-wrap tabular-nums">11:30</span>、<span class="no-wrap tabular-nums">13:00</span>、<span class="no-wrap tabular-nums">14:00</span>、<span class="no-wrap tabular-nums">15:00</span>、<span class="no-wrap tabular-nums">16:00</span>
+                                                </li>
+                                                <li>
+                                                    轉運站出發（僅上車）：<span class="no-wrap tabular-nums">11:00</span>、<span class="no-wrap tabular-nums">12:00</span>、<span class="no-wrap tabular-nums">13:30</span>、<span class="no-wrap tabular-nums">14:30</span>、<span class="no-wrap tabular-nums">15:30</span>、<span class="no-wrap tabular-nums">16:30</span>
+                                                </li>
+                                                <li>
+                                                    僅供住宿房客於入住日三天前預約（團體訂房不適用），預約專線 <a href="tel:039351000" class="no-wrap font-medium text-charcoal underline decoration-sand/45 underline-offset-4">03-935-1000</a>；請提早 5–10 分鐘報到，車內禁止飲食。
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             6. 出席回函 (#rsvp) — 隱藏式 Iframe 提交至 Google 表單
+             ========================================================= -->
+        <section id="rsvp" class="scroll-mt-20 py-20 sm:py-28 px-4 sm:px-8 bg-ivory-surface/75">
+            <div class="max-w-xl mx-auto reveal">
+                <div class="text-center mb-10">
+                    <p class="font-display text-xs sm:text-sm tracking-[0.36em] uppercase text-sand-dark">
+                        RSVP
+                    </p>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-normal tracking-[0.24em] text-charcoal">
+                        出席回函
+                    </h2>
+                    <p class="mt-3 text-xs sm:text-sm tracking-[0.14em] text-charcoal-muted leading-relaxed">
+                        敬請於 <span class="no-wrap text-sand-dark font-medium">2027年1月31日</span> 前填寫回覆
+                    </p>
+                    <p class="mt-1 font-display italic text-xs tracking-[0.14em] text-charcoal-muted/85">
+                        Kindly respond by January 31, 2027
+                    </p>
+                </div>
+
+                <!-- 隱藏式 Iframe：避免表單送出時跳轉離開頁面 -->
+                <iframe name="hidden_rsvp_iframe" id="hidden_rsvp_iframe" style="display:none;" title="RSVP submission frame"></iframe>
+
+                <div class="rounded-3xl bg-white border border-sand/25 shadow-[0_22px_56px_-24px_rgba(58,52,46,0.15)] p-6 sm:p-10">
+                    <form
+                        id="rsvpForm"
+                        action="https://docs.google.com/forms/d/e/1FAIpQLSc9tXCVNl2BzAY8m3J1pI4SVbwC4o1Io8DH6IeRHR08ZPGmzw/formResponse"
+                        method="POST"
+                        target="hidden_rsvp_iframe"
+                        accept-charset="UTF-8"
+                        novalidate
+                    >
+                        <div class="space-y-6">
+                            <!-- 1. 姓名 NAME -->
+                            <div>
+                                <label for="guestName" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    姓名
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">NAME</span>
+                                    <span class="text-sand ml-0.5">*</span>
+                                </label>
+                                <input
+                                    type="text"
+                                    id="guestName"
+                                    name="entry.468892640"
+                                    value=""
+                                    placeholder="請輸入您的姓名"
+                                    autocomplete="name"
+                                    required
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                >
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="guestName"></p>
+                            </div>
+
+                            <!-- 2. 出席意願 ATTENDANCE -->
+                            <div>
+                                <label for="attendance" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    出席意願
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">ATTENDANCE</span>
+                                    <span class="text-sand ml-0.5">*</span>
+                                </label>
+                                <select
+                                    id="attendance"
+                                    name="entry.1336563881"
+                                    required
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                >
+                                    <option value="" selected disabled>請選擇...</option>
+                                    <option value="我會參加">我會參加</option>
+                                    <option value="無法參加">無法參加</option>
+                                </select>
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="attendance"></p>
+                            </div>
+
+                            <!-- 3. 是否需要紙本喜帖 PRINTED INVITATION -->
+                            <div>
+                                <label for="printedInvite" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    是否需要紙本喜帖
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">PRINTED INVITATION</span>
+                                    <span class="text-sand ml-0.5">*</span>
+                                </label>
+                                <select
+                                    id="printedInvite"
+                                    name="entry.54067733"
+                                    required
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                >
+                                    <option value="" selected disabled>請選擇...</option>
+                                    <option value="是，請寄送紙本喜帖">是，請寄送紙本喜帖</option>
+                                    <option value="否，電子喜帖即可">否，電子喜帖即可</option>
+                                </select>
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="printedInvite"></p>
+                            </div>
+
+                            <!-- 4. 地址 ADDRESS -->
+                            <div>
+                                <label for="guestAddress" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    地址
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">ADDRESS</span>
+                                    <span id="guestAddressRequiredMark" class="hidden text-sand ml-0.5">*</span>
+                                </label>
+                                <input
+                                    type="text"
+                                    id="guestAddress"
+                                    name="entry.1605660537"
+                                    value=""
+                                    placeholder="請輸入收件地址"
+                                    autocomplete="street-address"
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                >
+                                <p id="guestAddressHint" class="mt-1.5 text-xs tracking-[0.06em] text-charcoal-muted/85">若需寄送紙本喜帖，請填寫完整收件地址</p>
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="guestAddress"></p>
+                            </div>
+
+                            <!-- 5. 電子郵件 EMAIL -->
+                            <div>
+                                <label for="guestEmail" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    電子郵件
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">EMAIL</span>
+                                </label>
+                                <input
+                                    type="email"
+                                    id="guestEmail"
+                                    name="entry.1757367768"
+                                    value=""
+                                    placeholder="請輸入電子郵件（選填）"
+                                    autocomplete="email"
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                >
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="guestEmail"></p>
+                            </div>
+
+                            <!-- 6. 賓客關係 RELATIONSHIP -->
+                            <div>
+                                <label for="relationship" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    賓客關係
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">RELATIONSHIP</span>
+                                    <span class="text-sand ml-0.5">*</span>
+                                </label>
+                                <select
+                                    id="relationship"
+                                    name="entry.1680339142"
+                                    required
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                >
+                                    <option value="" selected disabled>請選擇...</option>
+                                    <option value="新郎｜親友">新郎｜親友</option>
+                                    <option value="新娘｜親友">新娘｜親友</option>
+                                    <option value="男方父母｜親友">男方父母｜親友</option>
+                                    <option value="女方父母｜親友">女方父母｜親友</option>
+                                </select>
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="relationship"></p>
+                            </div>
+
+                            <!-- 7. 參加人數 NUMBER OF GUESTS -->
+                            <div>
+                                <label for="guestCount" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                    參加人數
+                                    <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">NUMBER OF GUESTS</span>
+                                    <span id="guestCountRequiredMark" class="text-sand ml-0.5">*</span>
+                                </label>
+                                <select
+                                    id="guestCount"
+                                    name="entry.1303306437"
+                                    required
+                                    class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em] tabular-nums"
+                                >
+                                    <option value="" selected disabled>請選擇...</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                </select>
+                                <p id="guestCountHint" class="mt-1.5 text-xs tracking-[0.06em] text-charcoal-muted/85">若同行超過 4 位，歡迎直接聯繫新人安排</p>
+                                <p class="field-error hidden mt-1.5 text-xs text-[#b56557]" data-error-for="guestCount"></p>
+                            </div>
+                        </div>
+
+                        <!-- 8. 智能條件欄位：僅於參加人數 > 0 時顯示與啟用 -->
+                        <div id="conditionalGuestFields" class="conditional-fields" aria-hidden="true">
+                            <div class="rounded-2xl bg-ivory border border-sage/30 p-5 sm:p-6 space-y-6">
+                                <div class="flex items-center gap-2 pb-2.5 border-b border-ivory-line">
+                                    <span class="w-2 h-2 rounded-full bg-sage"></span>
+                                    <p class="text-xs tracking-[0.16em] text-sage-dark">出席賓客需求</p>
+                                </div>
+
+                                <!-- 是否需要兒童椅 HIGH CHAIR -->
+                                <div>
+                                    <label for="highChair" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                        是否需要兒童椅
+                                        <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">HIGH CHAIR</span>
+                                    </label>
+                                    <select
+                                        id="highChair"
+                                        name="entry.942091376"
+                                        disabled
+                                        class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em]"
+                                    >
+                                        <option value="" selected disabled>請選擇...</option>
+                                        <option value="不需要兒童椅">不需要兒童椅</option>
+                                        <option value="需要兒童椅">需要兒童椅</option>
+                                    </select>
+                                </div>
+
+                                <!-- 飲食需求 DIETARY NEEDS -->
+                                <div>
+                                    <label for="dietaryNeeds" class="block text-sm tracking-[0.12em] text-charcoal mb-2">
+                                        飲食需求
+                                        <span class="font-display text-xs tracking-[0.2em] text-sage-dark uppercase ml-1.5">DIETARY NEEDS</span>
+                                    </label>
+                                    <textarea
+                                        id="dietaryNeeds"
+                                        name="entry.1842733373"
+                                        rows="3"
+                                        disabled
+                                        placeholder="例如:素食*人數"
+                                        class="rsvp-input w-full rounded-xl px-4 py-3 text-[15px] tracking-[0.06em] leading-relaxed resize-none"
+                                    ></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 送出按鈕 -->
+                        <div class="mt-9">
+                            <button
+                                type="submit"
+                                id="submitBtn"
+                                class="btn-sand w-full py-3.5 sm:py-4 rounded-full text-white text-sm sm:text-[15px] tracking-[0.24em] flex items-center justify-center gap-2 disabled:opacity-65 disabled:cursor-not-allowed"
+                            >
+                                <span id="submitBtnText">送出回函</span>
+                                <svg id="submitSpinner" class="hidden animate-spin w-4 h-4 text-white" viewBox="0 0 24 24" fill="none">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"></circle>
+                                    <path class="opacity-90" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+                                </svg>
+                            </button>
+                            <p class="mt-4 text-center text-[11px] tracking-[0.12em] text-charcoal-muted/80">
+                                資料將安全傳送至新人 Google 表單
+                            </p>
+                        </div>
+                    </form>
+
+                    <!-- 送出成功感謝卡（初始隱藏） -->
+                    <div id="rsvpThankYou" class="hidden text-center py-6 sm:py-10">
+                        <div class="w-16 h-16 rounded-full bg-sage-light/75 border border-sage/45 text-sage-dark flex items-center justify-center mx-auto mb-5">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-normal tracking-[0.16em] text-charcoal">
+                            感謝您的回覆
+                            <span class="font-display italic text-sand-dark block sm:inline sm:ml-2 mt-1 sm:mt-0">&middot; Thank You</span>
+                        </h3>
+                        <p id="rsvpSummary" class="mt-4 text-sm leading-[2] tracking-[0.06em] text-charcoal-muted max-w-sm mx-auto">
+                            我們已收到您的出席回函，期待與您相見。
+                        </p>
+                        <button
+                            type="button"
+                            id="resetRsvpBtn"
+                            class="mt-8 px-7 py-2.5 rounded-full border border-sand/65 text-xs sm:text-sm tracking-[0.16em] text-charcoal hover:bg-sand hover:text-white transition-all duration-300"
+                        >
+                            填寫另一份回函
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         頁尾 (Footer)
+         ========================================================= -->
+    <footer class="bg-ivory-footer border-t border-ivory-line py-14 px-6 text-center">
+        <div class="max-w-xl mx-auto">
+            <div class="w-11 h-11 rounded-full border border-sand/55 bg-white/75 flex items-center justify-center mx-auto font-display text-xs tracking-[0.06em] text-charcoal whitespace-nowrap">
+                W&nbsp;&amp;&nbsp;W
+            </div>
+            <p class="mt-5 font-display text-3xl sm:text-4xl font-light tracking-[0.1em] text-charcoal whitespace-nowrap">
+                Wentao &amp; Wenling
+            </p>
+            <p class="mt-2 font-display text-xs sm:text-sm tracking-[0.22em] text-sand-dark">
+                <span class="no-wrap">2027.04.25</span>
+                <span class="mx-1.5">&middot;</span>
+                <span class="no-wrap font-tc tracking-[0.14em]">宜蘭蘭城晶英酒店</span>
+            </p>
+            <div class="w-10 h-px bg-sage/50 mx-auto my-5"></div>
+            <p class="text-xs sm:text-sm tracking-[0.22em] text-charcoal-muted">
+                往後餘生，請多指教
+            </p>
+        </div>
+    </footer>
+
+    <!-- 輕量通知 Toast -->
+    <div
+        id="toast"
+        role="status"
+        aria-live="polite"
+        class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] px-5 py-2.5 rounded-full bg-charcoal/[0.92] text-ivory text-xs sm:text-sm tracking-[0.14em] shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-3 whitespace-nowrap"
+    >
+        已複製地址
+    </div>
+
+    <!-- =========================================================
+         互動邏輯腳本
+         ========================================================= -->
+    <script>
+        (function () {
+            'use strict';
+
+            // ---------------------------------------------------------
+            // 1. 雙層自適應封面構圖：確保新娘與新郎臉部絕不被裁切或遮擋
+            // ---------------------------------------------------------
+            const hero = document.getElementById('hero');
+            const heroBlurBg = document.getElementById('heroBlurBg');
+            const heroBlurTint = document.getElementById('heroBlurTint');
+            const heroMainWrap = document.getElementById('heroMainWrap');
+            const heroMainImg = document.getElementById('heroMainImg');
+
+            function updateHeroFraming() {
+                if (!hero || !heroMainImg || !heroMainWrap || !heroBlurBg || !heroBlurTint) return;
+                if (!heroMainImg.naturalWidth || !heroMainImg.naturalHeight) return;
+
+                const imgAR = heroMainImg.naturalWidth / heroMainImg.naturalHeight;
+                const boxAR = hero.clientWidth / hero.clientHeight;
+                const isDesktop = window.innerWidth >= 768;
+
+                // 若照片與螢幕長寬比落差過大，自動切換為「完整不裁切 + 柔焦環境背景」模式
+                if (boxAR / imgAR > 1.32 || imgAR / boxAR > 1.65) {
+                    heroBlurBg.classList.remove('hidden');
+                    heroBlurTint.classList.remove('hidden');
+
+                    heroMainWrap.className = 'absolute left-0 right-0 flex items-center justify-center px-4';
+                    heroMainWrap.style.top = isDesktop ? '64px' : '56px';
+                    heroMainWrap.style.bottom = isDesktop ? '118px' : '108px';
+
+                    heroMainImg.className = 'max-h-full max-w-full w-auto h-auto object-contain object-center rounded-sm border border-[#faf8f5]/45 shadow-[0_20px_50px_rgba(38,32,26,0.28)]';
+                } else {
+                    // 比例相近時，切換為滿版全螢幕裁切，並依 CSS 焦點變數將照片往上移避免遮臉
+                    heroBlurBg.classList.add('hidden');
+                    heroBlurTint.classList.add('hidden');
+
+                    heroMainWrap.className = 'absolute inset-0';
+                    heroMainWrap.style.top = '';
+                    heroMainWrap.style.bottom = '';
+
+                    heroMainImg.className = 'w-full h-full object-cover hero-cover-position';
+                }
+            }
+
+            if (heroMainImg) {
+                heroMainImg.addEventListener('load', updateHeroFraming);
+                if (heroMainImg.complete && heroMainImg.naturalWidth > 0) {
+                    updateHeroFraming();
+                }
+            }
+            document.addEventListener('DOMContentLoaded', updateHeroFraming);
+            window.addEventListener('resize', updateHeroFraming, { passive: true });
+
+            // ---------------------------------------------------------
+            // 2. 固定毛玻璃導覽列捲動狀態
+            // ---------------------------------------------------------
+            const siteNav = document.getElementById('siteNav');
+            function syncNavScroll() {
+                if (!siteNav) return;
+                siteNav.classList.toggle('is-scrolled', window.scrollY > 28);
+            }
+            window.addEventListener('scroll', syncNavScroll, { passive: true });
+            syncNavScroll();
+
+            // ---------------------------------------------------------
+            // 3. 倒數計時器（目標：2027-04-25T18:00:00+08:00 晚宴開席）
+            // ---------------------------------------------------------
+            const targetTime = new Date('2027-04-25T18:00:00+08:00').getTime();
+            const cdDays = document.getElementById('cd-days');
+            const cdHours = document.getElementById('cd-hours');
+            const cdMins = document.getElementById('cd-mins');
+            const cdSecs = document.getElementById('cd-secs');
+
+            function pad2(val) {
+                return String(Math.max(0, Math.floor(val))).padStart(2, '0');
+            }
+
+            function updateCountdown() {
+                const diff = targetTime - Date.now();
+                if (diff <= 0) {
+                    if (cdDays) cdDays.textContent = '00';
+                    if (cdHours) cdHours.textContent = '00';
+                    if (cdMins) cdMins.textContent = '00';
+                    if (cdSecs) cdSecs.textContent = '00';
+                    return;
+                }
+                const days = Math.floor(diff / 86400000);
+                const hours = Math.floor((diff % 86400000) / 3600000);
+                const mins = Math.floor((diff % 3600000) / 60000);
+                const secs = Math.floor((diff % 60000) / 1000);
+
+                if (cdDays) cdDays.textContent = days < 10 ? pad2(days) : String(days);
+                if (cdHours) cdHours.textContent = pad2(hours);
+                if (cdMins) cdMins.textContent = pad2(mins);
+                if (cdSecs) cdSecs.textContent = pad2(secs);
+            }
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // ---------------------------------------------------------
+            // 4. 輕量通知 Toast
+            // ---------------------------------------------------------
+            const toast = document.getElementById('toast');
+            let toastTimer = null;
+            function showToast(msg) {
+                if (!toast) return;
+                toast.textContent = msg;
+                toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+                toast.classList.add('opacity-100', 'translate-y-0');
+                if (toastTimer) clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+                }, 2400);
+            }
+
+            // ---------------------------------------------------------
+            // 5. 複製地址（Clipboard API + execCommand 相容備援）
+            // ---------------------------------------------------------
+            const copyAddressBtn = document.getElementById('copyAddressBtn');
+            function fallbackCopyText(text) {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.top = '-9999px';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                const copied = document.execCommand('copy');
+                document.body.removeChild(ta);
+                return copied;
+            }
+
+            if (copyAddressBtn) {
+                copyAddressBtn.addEventListener('click', () => {
+                    const address = copyAddressBtn.getAttribute('data-address') || '260 宜蘭縣宜蘭市民權路二段36號';
+                    if (navigator.clipboard && window.isSecureContext) {
+                        navigator.clipboard.writeText(address)
+                            .then(() => showToast('已複製地址'))
+                            .catch(() => {
+                                try {
+                                    showToast(fallbackCopyText(address) ? '已複製地址' : '複製失敗，請手動選取');
+                                } catch (err) {
+                                    showToast('複製失敗，請手動選取');
+                                }
+                            });
+                    } else {
+                        try {
+                            showToast(fallbackCopyText(address) ? '已複製地址' : '複製失敗，請手動選取');
+                        } catch (err) {
+                            showToast('複製失敗，請手動選取');
+                        }
+                    }
+                });
+            }
+
+            // ---------------------------------------------------------
+            // 6. 加入行事曆 (.ics) — 2027-04-25 17:00–21:30（UTC 09:00–13:30）
+            // ---------------------------------------------------------
+            const addCalendarBtn = document.getElementById('addCalendarBtn');
+            if (addCalendarBtn) {
+                addCalendarBtn.addEventListener('click', () => {
+                    try {
+                        const icsContent = [
+                            'BEGIN:VCALENDAR',
+                            'VERSION:2.0',
+                            'PRODID:-//Wentao & Wenling//Wedding Invitation//ZH-TW',
+                            'CALSCALE:GREGORIAN',
+                            'METHOD:PUBLISH',
+                            'BEGIN:VEVENT',
+                            'UID:wentao-wenling-20270425@wedding',
+                            'DTSTAMP:20261225T000000Z',
+                            'DTSTART:20270425T090000Z',
+                            'DTEND:20270425T133000Z',
+                            'SUMMARY:Wentao & Wenling 婚宴',
+                            'LOCATION:宜蘭蘭城晶英酒店 6F 宴會一廳（260 宜蘭縣宜蘭市民權路二段 36 號）',
+                            'DESCRIPTION:17:00 迎賓雞尾酒、360度環拍機、摺氣球 | 18:00 晚宴開席',
+                            'END:VEVENT',
+                            'END:VCALENDAR'
+                        ].join('\r\n');
+
+                        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+                        const url = URL.createObjectURL(blob);
+                        const link = document.createElement('a');
+                        link.href = url;
+                        link.download = 'wentao-wenling-wedding.ics';
+                        document.body.appendChild(link);
+                        link.click();
+                        document.body.removeChild(link);
+                        setTimeout(() => URL.revokeObjectURL(url), 1000);
+                        showToast('已下載行事曆檔案');
+                    } catch (err) {
+                        showToast('無法建立行事曆檔案');
+                    }
+                });
+            }
+
+            // ---------------------------------------------------------
+            // 7. 交通指引摺疊面板 (Accordion) — 預設全部收合
+            // ---------------------------------------------------------
+            document.querySelectorAll('.accordion-item').forEach((item) => {
+                const trigger = item.querySelector('.accordion-trigger');
+                const panel = item.querySelector('.accordion-panel');
+                if (!trigger || !panel) return;
+
+                trigger.addEventListener('click', () => {
+                    const isOpen = item.classList.toggle('is-open');
+                    trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                    panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+                });
+            });
+
+            // ---------------------------------------------------------
+            // 8. 出席回函：智能欄位連動 + 隱藏式 Iframe 提交
+            // ---------------------------------------------------------
+            const rsvpForm = document.getElementById('rsvpForm');
+            const hiddenIframe = document.getElementById('hidden_rsvp_iframe');
+            const rsvpThankYou = document.getElementById('rsvpThankYou');
+            const rsvpSummary = document.getElementById('rsvpSummary');
+            const resetRsvpBtn = document.getElementById('resetRsvpBtn');
+
+            const guestName = document.getElementById('guestName');
+            const attendance = document.getElementById('attendance');
+            const printedInvite = document.getElementById('printedInvite');
+            const guestAddress = document.getElementById('guestAddress');
+            const guestAddressRequiredMark = document.getElementById('guestAddressRequiredMark');
+            const guestAddressHint = document.getElementById('guestAddressHint');
+            const guestEmail = document.getElementById('guestEmail');
+            const relationship = document.getElementById('relationship');
+            const guestCount = document.getElementById('guestCount');
+            const guestCountRequiredMark = document.getElementById('guestCountRequiredMark');
+            const guestCountHint = document.getElementById('guestCountHint');
+
+            const conditionalGuestFields = document.getElementById('conditionalGuestFields');
+            const highChair = document.getElementById('highChair');
+            const dietaryNeeds = document.getElementById('dietaryNeeds');
+            const submitBtn = document.getElementById('submitBtn');
+            const submitBtnText = document.getElementById('submitBtnText');
+            const submitSpinner = document.getElementById('submitSpinner');
+
+            // 提交狀態旗標與備援計時器
+            let submitted = false;
+            let fallbackTimer = null;
+
+            // 欄位錯誤訊息顯示與清除工具
+            function setFieldError(id, msg) {
+                const input = document.getElementById(id);
+                const err = document.querySelector(`.field-error[data-error-for="${id}"]`);
+                if (input) input.classList.add('has-error');
+                if (err) {
+                    err.textContent = msg;
+                    err.classList.remove('hidden');
+                }
+            }
+
+            function clearFieldError(id) {
+                const input = document.getElementById(id);
+                const err = document.querySelector(`.field-error[data-error-for="${id}"]`);
+                if (input) input.classList.remove('has-error');
+                if (err) {
+                    err.textContent = '';
+                    err.classList.add('hidden');
+                }
+            }
+
+            function clearAllErrors() {
+                document.querySelectorAll('.rsvp-input.has-error').forEach((el) => el.classList.remove('has-error'));
+                document.querySelectorAll('.field-error').forEach((el) => {
+                    el.textContent = '';
+                    el.classList.add('hidden');
+                });
+            }
+
+            // 僅於參加人數嚴格大於 0 且未停用時顯示並啟用兒童椅與飲食需求欄位
+            function syncConditionalFields() {
+                if (!guestCount || !conditionalGuestFields || !highChair || !dietaryNeeds) return;
+                const raw = guestCount.value.trim();
+                const count = raw === '' ? NaN : Number(raw);
+                const shouldShow = !guestCount.disabled && !Number.isNaN(count) && count > 0;
+
+                if (shouldShow) {
+                    conditionalGuestFields.classList.add('is-visible');
+                    conditionalGuestFields.setAttribute('aria-hidden', 'false');
+                    highChair.disabled = false;
+                    dietaryNeeds.disabled = false;
+                    conditionalGuestFields.style.maxHeight = conditionalGuestFields.scrollHeight + 24 + 'px';
+                } else {
+                    conditionalGuestFields.classList.remove('is-visible');
+                    conditionalGuestFields.setAttribute('aria-hidden', 'true');
+                    conditionalGuestFields.style.maxHeight = '0px';
+                    highChair.disabled = true;
+                    highChair.value = '';
+                    dietaryNeeds.disabled = true;
+                    dietaryNeeds.value = '';
+                }
+            }
+
+            // 配合 Google 表單僅保留 1–4 選項：選「無法參加」時停用參加人數（避免送出無效值）
+            function syncAttendanceState() {
+                if (!attendance || !guestCount) return;
+                const isDeclining = attendance.value === '無法參加';
+
+                if (isDeclining) {
+                    guestCount.value = '';
+                    guestCount.disabled = true;
+                    guestCount.required = false;
+                    clearFieldError('guestCount');
+                    if (guestCountRequiredMark) guestCountRequiredMark.classList.add('hidden');
+                    if (guestCountHint) guestCountHint.textContent = '您已選擇無法參加，無須填寫參加人數';
+                } else {
+                    guestCount.disabled = false;
+                    guestCount.required = true;
+                    if (guestCountRequiredMark) guestCountRequiredMark.classList.remove('hidden');
+                    if (guestCountHint) guestCountHint.textContent = '若同行超過 4 位，歡迎直接聯繫新人安排';
+                }
+
+                syncConditionalFields();
+            }
+
+            // 紙本喜帖選「是」時，自動將地址設為必填；其餘維持顯示但選填
+            function syncInviteAddressState() {
+                if (!printedInvite || !guestAddress) return;
+                const needsPaper = printedInvite.value === '是，請寄送紙本喜帖';
+
+                if (needsPaper) {
+                    guestAddress.required = true;
+                    if (guestAddressRequiredMark) guestAddressRequiredMark.classList.remove('hidden');
+                    if (guestAddressHint) guestAddressHint.textContent = '您已選擇紙本喜帖，請填寫完整收件地址';
+                } else {
+                    guestAddress.required = false;
+                    clearFieldError('guestAddress');
+                    if (guestAddressRequiredMark) guestAddressRequiredMark.classList.add('hidden');
+                    if (guestAddressHint) guestAddressHint.textContent = '若需寄送紙本喜帖，請填寫完整收件地址';
+                }
+            }
+
+            // 視窗尺寸改變時重新計算已展開的摺疊面板與條件區塊高度
+            window.addEventListener('resize', () => {
+                document.querySelectorAll('.accordion-item.is-open .accordion-panel').forEach((panel) => {
+                    panel.style.maxHeight = panel.scrollHeight + 'px';
+                });
+                if (conditionalGuestFields && conditionalGuestFields.classList.contains('is-visible')) {
+                    conditionalGuestFields.style.maxHeight = conditionalGuestFields.scrollHeight + 24 + 'px';
+                }
+            }, { passive: true });
+
+            if (guestCount) {
+                guestCount.addEventListener('change', () => {
+                    clearFieldError('guestCount');
+                    syncConditionalFields();
+                });
+            }
+
+            if (attendance) {
+                attendance.addEventListener('change', () => {
+                    clearFieldError('attendance');
+                    syncAttendanceState();
+                });
+            }
+
+            if (printedInvite) {
+                printedInvite.addEventListener('change', () => {
+                    clearFieldError('printedInvite');
+                    syncInviteAddressState();
+                });
+            }
+
+            [guestName, guestAddress, guestEmail, relationship].forEach((el) => {
+                if (!el) return;
+                el.addEventListener('input', () => clearFieldError(el.id));
+                el.addEventListener('change', () => clearFieldError(el.id));
+            });
+
+            function validateForm() {
+                clearAllErrors();
+                let valid = true;
+                let firstInvalid = null;
+
+                function fail(id, msg) {
+                    setFieldError(id, msg);
+                    if (!firstInvalid) firstInvalid = document.getElementById(id);
+                    valid = false;
+                }
+
+                const nameVal = guestName.value.trim();
+                const attendVal = attendance.value;
+                const inviteVal = printedInvite.value;
+                const addressVal = guestAddress.value.trim();
+                const emailVal = guestEmail.value.trim();
+                const relVal = relationship.value;
+                const countVal = guestCount.value;
+                const validCounts = ['1', '2', '3', '4'];
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (!nameVal) fail('guestName', '請輸入您的姓名');
+                if (!attendVal) fail('attendance', '請選擇出席意願');
+                if (!inviteVal) fail('printedInvite', '請選擇是否需要紙本喜帖');
+
+                if (inviteVal === '是，請寄送紙本喜帖' && !addressVal) {
+                    fail('guestAddress', '選擇紙本喜帖時，請填寫收件地址');
+                }
+
+                // 電子郵件為選填：僅在賓客有輸入內容時才驗證格式
+                if (emailVal && !emailRegex.test(emailVal)) {
+                    fail('guestEmail', '請輸入有效的電子郵件格式');
+                }
+
+                if (!relVal) fail('relationship', '請選擇賓客關係');
+
+                if (attendVal !== '無法參加' && !validCounts.includes(countVal)) {
+                    fail('guestCount', '請選擇參加人數（1–4 位）');
+                }
+
+                if (!valid && firstInvalid) {
+                    firstInvalid.focus({ preventScroll: false });
+                }
+                return valid;
+            }
+
+            function showThankYou() {
+                if (!submitted) return;
+                submitted = false;
+
+                if (fallbackTimer) {
+                    clearTimeout(fallbackTimer);
+                    fallbackTimer = null;
+                }
+
+                const nameText = guestName.value.trim();
+                const attendText = attendance.value;
+                const countText = guestCount.value.trim();
+
+                if (rsvpSummary) {
+                    if (attendText === '無法參加' || !countText || Number(countText) === 0) {
+                        rsvpSummary.textContent = `親愛的 ${nameText || '貴賓'}，感謝您的回覆與祝福。雖然這次未能相聚，我們仍深深珍惜這份心意。`;
+                    } else {
+                        rsvpSummary.textContent = `親愛的 ${nameText || '貴賓'}，我們已收到您的出席回函（共 ${countText} 位）。期待在 2027年4月25日 宜蘭蘭城晶英酒店與您相見！`;
+                    }
+                }
+
+                submitBtn.disabled = false;
+                submitBtnText.textContent = '送出回函';
+                submitSpinner.classList.add('hidden');
+
+                rsvpForm.classList.add('hidden');
+                rsvpThankYou.classList.remove('hidden');
+            }
+
+            if (hiddenIframe) {
+                hiddenIframe.addEventListener('load', () => {
+                    if (submitted) showThankYou();
+                });
+            }
+
+            if (rsvpForm) {
+                rsvpForm.addEventListener('submit', (e) => {
+                    if (submitted) {
+                        e.preventDefault();
+                        return;
+                    }
+                    if (!validateForm()) {
+                        e.preventDefault();
+                        return;
+                    }
+                    submitted = true;
+                    if (submitBtnText) submitBtnText.textContent = '傳送中...';
+                    if (submitSpinner) submitSpinner.classList.remove('hidden');
+                    // 延後停用送出按鈕，避免部分瀏覽器同步 disable 導致 POST 請求被中斷
+                    setTimeout(() => {
+                        if (submitted && submitBtn) submitBtn.disabled = true;
+                    }, 0);
+
+                    // 1800ms 備援，防止跨域 iframe 在預覽沙盒中未觸發 load 事件
+                    fallbackTimer = setTimeout(showThankYou, 1800);
+                });
+            }
+
+            if (resetRsvpBtn) {
+                resetRsvpBtn.addEventListener('click', () => {
+                    submitted = false;
+                    if (fallbackTimer) {
+                        clearTimeout(fallbackTimer);
+                        fallbackTimer = null;
+                    }
+                    rsvpForm.reset();
+                    clearAllErrors();
+                    syncAttendanceState();
+                    syncInviteAddressState();
+                    rsvpThankYou.classList.add('hidden');
+                    rsvpForm.classList.remove('hidden');
+                });
+            }
+
+            syncAttendanceState();
+            syncInviteAddressState();
+
+            // ---------------------------------------------------------
+            // 9. 捲動進場柔化動畫 (IntersectionObserver + 安全備援)
+            // ---------------------------------------------------------
+            const revealEls = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('is-revealed');
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.1, rootMargin: '0px 0px -20px 0px' }
+                );
+                revealEls.forEach((el) => observer.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add('is-revealed'));
+            }
+        })();
+    </script>
+</body>
+</html>
